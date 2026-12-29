@@ -29,6 +29,9 @@ collections:
     format: "frontmatter"  # <--- Important pour que Decap gère bien le YAML + contenu
     create: true
     slug: "{{year}}-{{month}}-{{slug}}"
+    # Un dossier d'images par sortie : public/uploads/sorties/<dossierImages>/
+    media_folder: "/public/uploads/sorties/{{fields.dossierImages}}"
+    public_folder: "/uploads/sorties/{{fields.dossierImages}}"
     sortable_fields: ['title', 'startDate', 'status', 'published', 'commit_date']
 
     # 2. BOUTONS DE FILTRE rapides en haut de l'admin
@@ -74,6 +77,8 @@ collections:
       - { label: "Résumé succinct", name: "description", widget: "text" }
       - { label: "Publier sur le site", name: "published", widget: "boolean", default: true,
        hint: "Si décoché, la sortie sera masquée sur le site public." , required: false}
+      - { label: "Dossier des images", name: "dossierImages", widget: "dossier-images",
+       hint: "Rempli automatiquement : les images de cette sortie sont rangées dans ce dossier." }
       - { label: "Compte-rendu / Détails du programme", name: "body", widget: "richtext" }
 
   # -------------------------------------------------------------
