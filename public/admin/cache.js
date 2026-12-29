@@ -75,7 +75,7 @@
         );
       await vider(supprimer);
       alert('Cache vidé.');
-      location.href = '/admin/';
+      location.href = '/admin/index.html';
     } catch (erreur) {
       console.error(erreur);
       alert('Le cache n’a pas pu être vidé : ' + (erreur && erreur.message ? erreur.message : erreur));
