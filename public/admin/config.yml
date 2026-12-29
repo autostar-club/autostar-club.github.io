@@ -2,13 +2,16 @@
 backend:
   name: github
   repo: autostar-club/autostar-club.github.io
-  branch: main
+  branch: test-final # TEST : remettre « main » avant toute fusion
   base_url: https://decap-proxy-autostar-club.olivier-barais.workers.dev
   auth_endpoint: /auth
   slug: 
       encoding: "ascii"
       clean_accents: true
       sanitize_replacement: "_"
+
+# TEST : avec `npx decap-server`, l’admin en local écrit sur le disque, pas sur GitHub
+local_backend: true
 
 # Stockage des images et médias importés via le CMS
 media_folder: "public/uploads"
