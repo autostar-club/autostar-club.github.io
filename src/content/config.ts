@@ -22,6 +22,7 @@ const sortiesCollection = defineCollection({
     organizers: z.string().optional(),
     image: z.string().optional(),
     pdfProgram: z.string().optional(),
+    dossierImages: z.string().optional(), // Sous-dossier de public/uploads/sorties/ (utilisé par Decap CMS)
     description: z.string(),
     slug: z.string().optional(),
     published: z.boolean().default(true), // Champ pour indiquer si la fiche est publiée ou non

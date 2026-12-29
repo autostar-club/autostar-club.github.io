@@ -35,6 +35,7 @@ Ce document synthétise les choix architecturaux, les modèles de données, les 
 │   │   ├── config.yml            # Schémas et règles des collections CMS
 │   │   └── index.html            # Entrée CMS + styles et composants d'aperçu
 │   ├── uploads/                  # Médias (images, PDF) accessibles publiquement
+│   │   └── sorties/<dossier>/    # Images de chaque sortie (champ `dossierImages` du front matter)
 │   ├── logo.webp                 # Logo officiel Club Autostar
 │   └── ffaacc.webp               # Logo FFACCC pour le bandeau d'affiliation
 │
