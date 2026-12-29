@@ -82,29 +82,6 @@
 
       CMS.registerWidget('custom-image', 'image', ImagePreview);
 
-      // Dossier des images d'une sortie : fixé une fois pour toutes, car les liens
-      // des images en dépendent. Un nom provisoire basé sur le titre casserait les
-      // liens dès que le titre change.
-      const DossierImagesControl = createClass({
-        componentDidMount: function() {
-          if (this.props.value) return;
-          const slug = this.props.entry && this.props.entry.get('slug');
-          const horodatage = new Date().toISOString().slice(0, 19).replace(/[-:]/g, '').replace('T', '-');
-          this.props.onChange(slug || 'sortie-' + horodatage);
-        },
-        render: function() {
-          return h('input', {
-            id: this.props.forID,
-            className: this.props.classNameWrapper,
-            type: 'text',
-            readOnly: true,
-            value: this.props.value || ''
-          });
-        }
-      });
-
-      CMS.registerWidget('dossier-images', DossierImagesControl);
-
          // 2. INJECTER LES RÈGLES EXACTES DE VOTRE COMPOSANT Prose.astro
       CMS.registerPreviewStyle(`
         /* Reproduction exacte du rendu Prose.astro */
